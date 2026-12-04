@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Full-Screen Background</title>
+  <style>
+    * {
+      margin: 10;
+      padding: 10;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 80%;
+      height: 80%;
+    }
+
+    body {
+      /* Replace 'your-image.jpg' with your actual image path or URL */
+      background-image: url('ima.png');
+      background-size: cover;       /* Scales the image to fill the entire screen */
+      background-position: center;  /* Keeps the image centered on all screen sizes */
+      background-repeat: no-repeat; /* Prevents the image from tiling */
+      background-attachment: fixed; /* Keeps the background stationary if content scrolls */
+    }
+  </style>
+</head>
+<body>
+
+</body>
+</html>
