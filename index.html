@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>50% Zoom Out Background</title>
+  <title>50% Screen Width Background</title>
   <style>
     * {
       margin: 0;
@@ -14,26 +14,18 @@
     html, body {
       width: 100%;
       height: 100%;
-      overflow: hidden;
     }
 
     body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .bg-image {
       /* Replace 'your-image.jpg' with your actual image path or URL */
-      content: url('ima.png');
-      transform: scale(0.5); /* Zooms out to 50% of actual image size */
-      pointer-events: none;  /* Keeps it behaving like a background */
+      background-image: url('ima.png');
+      background-size: 50% auto;    /* Width is 50% of screen; height scales automatically */
+      background-position: center;  /* Keeps it centered on mobile and desktop */
+      background-repeat: no-repeat;
     }
   </style>
 </head>
 <body>
-
-  <img class="bg-image" alt="">
 
 </body>
 </html>
