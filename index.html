@@ -3,30 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Full-Screen Background</title>
+  <title>50% Zoom Out Background</title>
   <style>
     * {
-      margin: 10;
-      padding: 10;
+      margin: 0;
+      padding: 0;
       box-sizing: border-box;
     }
 
     html, body {
-      width: 80%;
-      height: 80%;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
     }
 
     body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .bg-image {
       /* Replace 'your-image.jpg' with your actual image path or URL */
-      background-image: url('ima.png');
-      background-size: auto;       /* Scales the image to fill the entire screen */
-      background-position: center;  /* Keeps the image centered on all screen sizes */
-      background-repeat: no-repeat; /* Prevents the image from tiling */
-      background-attachment: fixed; /* Keeps the background stationary if content scrolls */
+      content: url('ima.png');
+      transform: scale(0.5); /* Zooms out to 50% of actual image size */
+      pointer-events: none;  /* Keeps it behaving like a background */
     }
   </style>
 </head>
 <body>
+
+  <img class="bg-image" alt="">
 
 </body>
 </html>
